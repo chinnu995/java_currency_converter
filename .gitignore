@@ -1,0 +1,33 @@
+# Database files (H2)
+data/
+*.db
+*.mv.db
+*.trace.db
+
+# Maven
+target/
+.m2/
+*.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Runtime
+*.pid
+*.pid.lock
+
+# Build
+build/
+out/
